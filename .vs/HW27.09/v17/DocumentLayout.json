@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Acer\\source\\repos\\HW27.09\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{397F618A-E412-4387-B9DD-1D5EFA37DFF6}|HW27.09\\HW27.09.csproj|c:\\users\\acer\\source\\repos\\hw27.09\\hw27.09\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{397F618A-E412-4387-B9DD-1D5EFA37DFF6}|HW27.09\\HW27.09.csproj|solutionrelative:hw27.09\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{903C3B56-CB02-40BA-ACAF-4B1D19155BEF}|Server\\Server.csproj|c:\\users\\acer\\source\\repos\\hw27.09\\server\\server.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{903C3B56-CB02-40BA-ACAF-4B1D19155BEF}|Server\\Server.csproj|solutionrelative:server\\server.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Server.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\HW27.09\\Server\\Server.cs",
+              "RelativeDocumentMoniker": "Server\\Server.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\HW27.09\\Server\\Server.cs",
+              "RelativeToolTip": "Server\\Server.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T22:55:20.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\HW27.09\\HW27.09\\Client.cs",
+              "RelativeDocumentMoniker": "HW27.09\\Client.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\HW27.09\\HW27.09\\Client.cs",
+              "RelativeToolTip": "HW27.09\\Client.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowDgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T22:55:07.348Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
